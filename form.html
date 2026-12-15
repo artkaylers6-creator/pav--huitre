@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Contacte PHF</title>
+</head>
+
+<body>
+    <!-- Barre de navigation -->
+    <header>
+        <a href="acceuil.html" class="logo" > Pavé Huître de Fort-Dauphin</a>
+
+        <nav>
+            <ul>
+                <li><a href="produit.html">Produit</a></li>
+                <li><a href="Démarche.html">Démarche</a></li>
+                <li><a href="Réalisation.html">Réalisations</a></li>
+                <li><a href="FAQ.html" title="Foire Aux Questions">FAQ</a></li>
+            </ul>
+            <button class="devis"><a href="form.html">Devis</a></button>
+        </nav>
+
+    </header>
+    <main>
+        <!-- formulaire de contacte -->
+        <section class="contact" id="contact">
+            <h2>Demander un devis</h2>
+            <p>Décrivez votre projet, nous vous répondons rapidement.</p>
+
+            <form class="formulaire" action="https://formspree.io/f/VOTRE_ID" method="POST">
+                <div class="champ">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+
+                <div class="champ">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="03X XX XXX XX" required>
+                </div>
+
+                <div class="champ">
+                    <label for="email">Email (facultatif)</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@mail.com">
+                </div>
+
+                <div class="champ">
+                    <label for="projet">Type de projet</label>
+                    <select id="projet" name="projet">
+                        <option value="allee">Allée ou chemin</option>
+                        <option value="terrasse">Terrasse</option>
+                        <option value="parking">Parking</option>
+                        <option value="cour">Cour</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="champ">
+                    <label for="surface">Surface approximative (m²)</label>
+                    <input type="number" id="surface" name="surface" min="1" placeholder="Ex : 20">
+                </div>
+
+                <div class="champ">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..."></textarea>
+                </div>
+
+                <button type="submit" class="bouton">Envoyer la demande</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Pavé Huître d'Anosy. Tous droits réservés.</p>
+        <p>Fort-Dauphin, Anosy, Madagascar | 0389001990</p>
+    </footer>
+
+</body>
+
+</html>

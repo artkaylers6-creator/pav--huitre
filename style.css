@@ -1,0 +1,723 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Lobster&family=Mogra&family=Rubik+Distressed&family=Rubik+Glitch&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Lobster&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Mogra&family=Rubik+Distressed&family=Rubik+Glitch&display=swap');
+
+/* ===============================
+------------Variable--------------
+=================================== */
+:root {
+  --fond: #F7F5F0;
+  --texte: #1F2D3A;
+  --principale: #2F6F73;
+  --accent: #C9A56A;
+  --gris: #D9D5CC;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--fond);
+  color: var(--texte);
+}
+
+.bouton {
+  background: var(--accent);
+  color: var(--texte);
+}
+
+/* ===============================
+-----------Header --------------
+=================================== */
+header {
+  background: var(--texte);
+  min-height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 1px 1px 10px var(--gris);
+}
+
+/* Logo header */
+.logo {
+  font-size: 2rem;
+  color: var(--accent);
+  text-decoration:underline;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+header nav ul li a {
+  color: var(--fond);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+/* Bouton */
+.devis {
+  font-size: 1rem;
+  background: var(--accent);
+  color: var(--texte);
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.devis:hover {
+  background: var(--gris);
+}
+
+/* media Queries */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    ;
+  }
+
+  nav {
+    justify-content: center;
+  }
+}
+
+/* ===============================
+------------En tete--------------
+=================================== */
+/* En-tête de la page */
+.en-tete {
+  background: var(--fond);
+  color: var(--principale);
+  padding: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 30px;
+}
+
+.contenu-en-tete {
+  flex: 1 1 320px;
+  text-align: center;
+}
+
+.contenu-en-tete h1 {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-family: 'Mogra', cursive;
+}
+
+.contenu-en-tete p {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+
+/* Bouton principal (c'est un lien <a> habillé en bouton) */
+.bouton {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--texte);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(201, 165, 106, 0.5);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.bouton:hover {
+  background: var(--gris);
+  transform: translateY(-2px);
+}
+
+/* Bouton Devis du menu */
+.devis {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--texte);
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(201, 165, 106, 0.5);
+  border-radius: 5px;
+  transition: background-color 0.3s ease;transform:  0.2s ease;
+}
+
+.devis:hover {
+  background: var(--gris);
+  transform: translateY(-2px);
+}
+
+/* Image */
+img.image-en-tete {
+  flex: 1 1 320px;
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 2px solid var(--texte);
+  border-radius: 5px;
+}
+
+/* Téléphone */
+@media (max-width: 700px) {
+  .en-tete {
+    padding: 1.5rem 1rem;
+  }
+  .bouton {
+    font-size: 1.1rem;
+  }
+}
+
+/* ===============================
+  --------------produit-----------
+   =============================== */
+
+/* ===============================
+   Section standard (toutes les pages)
+   =============================== */
+
+   .column{
+column-count: 2;
+column-rule: 1px solid var(--principale);
+column-gap: 2rem;
+   }
+   
+   #span-column{
+    column-span: all;
+   }
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  break-inside: avoid;
+}
+
+.section h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* ===============================
+   Présentation : texte à gauche, image à droite
+   =============================== */
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.intro-texte {
+  flex: 1;
+}
+
+.intro-texte p {
+  margin: 1rem 0 1.5rem;
+}
+
+.intro-image {
+  flex: 1;
+  max-width: 50%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===============================
+   Cartes (avantages, étapes, etc.)
+   =============================== */
+.cartes {
+  display: flex;
+  flex-wrap: wrap;            /* passent à la ligne si pas assez de place */
+  gap: 1.5rem;
+}
+
+.carte {
+  flex: 1 1 220px;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.carte h3 {
+  color: var(--principale);
+  margin-bottom: 0.5rem;
+}
+
+/* ===============================
+   Liste simple
+   =============================== */
+.liste {
+  list-style: none;
+}
+
+.liste li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--gris);
+}
+
+/* ===============================
+   Tableau (fiche technique)
+   =============================== */
+.tableau {
+  width: 100%;
+  max-width: 500px;
+  border-collapse: collapse;
+}
+
+.tableau th,
+.tableau td {
+  padding: 0.7rem;
+  border-bottom: 1px solid var(--gris);
+  text-align: left;
+}
+
+.tableau th {
+  color: var(--principale);
+  width: 40%;
+}
+
+/* ===============================
+   Étiquettes (utilisations)
+   =============================== */
+.etiquettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.etiquette {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--texte);
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* ===============================
+   Appel final
+   =============================== */
+.appel {
+  text-align: center;
+}
+
+.appel p {
+  margin-bottom: 1.5rem;
+}
+
+/* Lien en forme de bouton */
+a.bouton {
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* ===============================
+   Téléphone
+   =============================== */
+   @media(max-width: 700px){
+  .column{
+    column-count: 1;
+  }
+ }
+
+
+
+@media (max-width: 700px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-image {
+    max-width: 100%;
+  }
+}
+
+/* ===============================
+-----------Démarche--------------
+=================================== */
+.demarche-intro,
+.etapes,
+.suivi,
+.engagements {
+  padding: 3rem 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.demarche-intro {
+  text-align: center;
+}
+
+.demarche-intro p {
+  margin-top: 1rem;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.etapes h2,
+.suivi h2,
+.engagements h2 {
+  margin-bottom: 2rem;
+}
+
+/* Étapes de fabrication */
+.liste-etapes {
+  list-style: none;
+  position: relative;
+}
+
+/* Ligne verticale qui relie les étapes */
+.liste-etapes::before {
+  content: "";
+  position: absolute;
+  left: 40px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--gris);
+}
+
+.etape {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.numero {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--principale);
+  color: var(--fond);
+  font-weight: bold;
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
+}
+
+.etape-texte h3 {
+  color: var(--principale);
+  margin-bottom: 0.3rem;
+}
+
+/* Suivi de commande */
+.suivi{
+padding-top: 0.2rem;
+}
+
+.suivi-grille {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.suivi-carte {
+  flex: 1;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid var(--gris);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.suivi-carte:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.suivi-carte h3 {
+  color: var(--principale);
+  margin-bottom: 0.5rem;
+}
+
+/* Engagements */
+.engagements ul {
+  list-style: none;
+}
+
+.engagements li {
+  padding: 0.7rem 0 0.7rem 1.8rem;
+  border-bottom: 1px solid var(--gris);
+  position: relative;
+}
+
+.engagements li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--principale);
+  font-weight: bold;
+}
+  .appel{
+    margin-bottom: 2rem;
+  }
+
+/* Téléphone */
+@media (max-width: 700px) {
+  .suivi-grille {
+    flex-direction: column;
+  }
+}
+
+
+
+/* ===============================
+------------FAQ--------------
+=================================== */
+.faq-intro {
+  padding: 3rem 1.5rem 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.faq-intro p {
+  margin-top: 1rem;
+
+}
+
+/* Liste des questions */
+.faq {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+    font-size: 1.2rem;
+}
+
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: var(--accent);
+}
+
+.faq-item[open] {
+  border-color: var(--principale);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Question */
+.faq-item summary {
+  position: relative;
+  padding: 1rem 3rem 1rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+  /* enlève la flèche par défaut */
+  transition: color 0.3s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+  /* même chose pour Safari et Chrome */
+}
+
+.faq-item summary:hover {
+  color: var(--principale);
+}
+
+/* Petit "+" à droite, qui devient "−" quand c'est ouvert */
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.4rem;
+  color: var(--principale);
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+/* Réponse */
+.faq-item p {
+  padding: 0 1.2rem 1.2rem;
+  line-height: 1.6;
+}
+/* Téléphone */
+@media (max-width: 700px) {
+  .faq {
+    padding: 1rem;
+  }
+
+  .faq-item summary {
+    padding-right: 2.5rem;
+  }
+}
+
+
+
+
+
+
+/* ===============================
+------------Formulaire de contacte ou Devis--------------
+=================================== */
+.contact {
+  padding: 3rem 1rem;
+  text-align: left;
+  background-color: var(--texte);
+  color: var(--gris);
+}
+
+.formulaire {
+  max-width: 380px;
+  margin: 1.5rem auto 0;
+  /* pas de "auto" : il reste à gauche */
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.champ label {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 0.95rem;
+  border: 1px solid var(--gris);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--texte);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.champ textarea {
+  resize: vertical;
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  outline: none;
+  border-color: var(--principale);
+  box-shadow: 0 0 0 3px rgba(47, 111, 115, 0.2);
+}
+
+.formulaire .bouton {
+  align-self: flex-end;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  cursor: pointer;
+
+}
+
+
+/* Téléphone */
+@media (max-width: 700px) {
+  .contact {
+    padding: 2rem 1rem;
+  }
+
+  .formulaire .bouton,
+  .bouton-whatsapp {
+    width: 100%;
+    /* bouton pleine largeur, plus facile à toucher */
+    text-align: center;
+  }
+}
+
+
+
+/* ===============================
+------------footer--------------
+=================================== */
+.footer {
+  background: var(--texte);
+  color: var(--fond);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+  box-shadow: 1px 1px 10px var(--gris);
+  margin: 0;
+}
+
+.footer p+p {
+  margin-top: 0.4rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 700px) {
+
+  /* les blocs s'empilent sur téléphone */
+  .colonnes {
+    flex-direction: column;
+
+  }
+}
+
+
+
+
+
+
+
